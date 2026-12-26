@@ -1,6 +1,6 @@
 cask "sarv-terminal" do
-  version "1.12.7"
-  sha256 "b621c04a34b2d0236f4ee94162f5b46a9afeb1f9a51fca1f77a60f5e38b99dbf"
+  version "1.12.8"
+  sha256 "aa99950f7a0a5735720ef865219e565e814e5440f79d676c7b1b1cd932d608f0"
 
   url "https://github.com/Sarv/SarvTerminal/releases/download/v#{version}/SarvTerminal-#{version}.dmg",
       verified: "github.com/Sarv/SarvTerminal/"
